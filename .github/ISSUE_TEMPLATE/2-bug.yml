@@ -12,6 +12,18 @@ body:
       description: Qué está fallando.
     validations:
       required: true
+  - type: dropdown
+    id: severidad
+    attributes:
+      label: Severidad
+      description: Ante la duda, elige la más alta.
+      options:
+        - "S1 · Crítica: resultados financieros equivocados o sistema detenido"
+        - "S2 · Alta: una función principal falla, sin alterar resultados ya entregados"
+        - "S3 · Media: una función secundaria falla, o existe una alternativa"
+        - "S4 · Baja: cosmético o de documentación"
+    validations:
+      required: true
   - type: textarea
     id: pasos
     attributes:

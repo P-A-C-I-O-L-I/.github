@@ -1,0 +1,82 @@
+name: Ficha de diseño
+description: Pensar un cambio de riesgo alto antes de escribir código (ENG-004, sección 02).
+title: "Diseño: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obligatoria para los cambios de **riesgo alto**. Una o dos páginas: lo suficiente para pensar el problema completo.
+        No incluyas datos reales: ni nombres, ni cuentas, ni montos.
+  - type: input
+    id: tarea
+    attributes:
+      label: Issue de la tarea
+      description: El issue que esta ficha diseña.
+      placeholder: "#N"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: Qué hay que resolver y para quién, en una o dos frases.
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Qué existe ya. Contratos, ADRs y fixtures que aplican.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Otras formas de resolverlo y por qué se descartan.
+    validations:
+      required: true
+  - type: textarea
+    id: solucion
+    attributes:
+      label: Solución propuesta
+      description: Qué se hará, con qué módulos, y con qué datos de entrada y salida.
+    validations:
+      required: true
+  - type: textarea
+    id: riesgos
+    attributes:
+      label: Riesgos
+      description: Qué puede salir mal. ¿Puede un cliente ver datos de otro? ¿Qué pasa con una entrada maliciosa o malformada?
+    validations:
+      required: true
+  - type: checkboxes
+    id: pruebas
+    attributes:
+      label: Niveles de prueba que aplican
+      description: ENG-004, sección 03.
+      options:
+        - label: Unitarias
+        - label: De propiedades (Hypothesis)
+        - label: De integración (PostgreSQL, RabbitMQ o S3 reales)
+        - label: De aislamiento entre clientes
+        - label: De contrato
+        - label: De entradas maliciosas
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Afirmaciones comprobables. Cada una se convertirá en uno o más tests.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: dropdown
+    id: adr
+    attributes:
+      label: ¿Implica una decisión de arquitectura?
+      options:
+        - "No"
+        - "Sí: requiere un ADR antes de implementar"
+    validations:
+      required: true
