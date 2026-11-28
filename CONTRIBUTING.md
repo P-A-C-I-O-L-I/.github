@@ -1,6 +1,6 @@
 # Cómo contribuir en P A C I O L I
 
-Resumen obligatorio del proceso. La versión completa, con cada paso justificado, es la guía **ENG-002 · Flujo de trabajo con Git y GitHub** del repositorio `pacioli-architecture`.
+Resumen obligatorio del proceso. La versión completa, con cada paso justificado, es la guía **ENG-002 · Flujo de trabajo con Git y GitHub** de la documentación interna de la organización.
 
 ## Principios
 

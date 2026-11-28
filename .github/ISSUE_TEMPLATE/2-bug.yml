@@ -37,7 +37,7 @@ body:
     id: entorno
     attributes:
       label: Servicio y versión
-      placeholder: "pacioli-schema-registry 0.3.0, entorno local"
+      placeholder: "nombre-del-servicio 0.3.0, entorno local"
     validations:
       required: true
   - type: checkboxes

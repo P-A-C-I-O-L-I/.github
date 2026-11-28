@@ -18,7 +18,7 @@
 - [ ] Sin datos reales ni credenciales
 - [ ] Documentación afectada actualizada (README, contratos, ADRs)
 - [ ] Si toca datos de tenants: cubierto por la suite de aislamiento
-- [ ] Si cambia un contrato: actualizado en `pacioli-contracts`
+- [ ] Si cambia un contrato: actualizado en el repositorio de contratos
 - [ ] Commits firmados (Verified)
 
 ### Flujo con agentes (ADR-0016) — solo si el PR cambia comportamiento

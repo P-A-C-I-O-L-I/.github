@@ -4,7 +4,7 @@
 
 **Nunca reportes un problema de seguridad en un issue, un Pull Request ni un comentario**, aunque el repositorio sea privado: quedan registrados y visibles para todos sus miembros.
 
-Repórtalo directamente a los responsables de la organización, por un canal privado, a: `[correo de seguridad de P A C I O L I]`.
+Repórtalo directamente a los responsables de la organización, por un canal privado, a: `pacioli.dev@outlook.com`.
 
 Incluye qué encontraste, dónde, cómo reproducirlo y desde cuándo crees que existe. No incluyas el secreto ni el dato expuesto en el reporte: basta con indicar dónde está.
 
