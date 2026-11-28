@@ -20,3 +20,18 @@
 - [ ] Si toca datos de tenants: cubierto por la suite de aislamiento
 - [ ] Si cambia un contrato: actualizado en `pacioli-contracts`
 - [ ] Commits firmados (Verified)
+
+### Flujo con agentes (ADR-0016) — solo si el PR cambia comportamiento
+
+- [ ] Los tests se escribieron con test-designer **antes** del código, y la salida de pytest en rojo está pegada abajo.
+- [ ] El código se escribió con implementer, sin modificar los tests diseñados.
+- [ ] Se ejecutaron contract-reviewer, security-reviewer y quality-reviewer; sus hallazgos BLOQUEANTES están resueltos.
+- [ ] Los hallazgos no aplicados están listados con su razón.
+
+<details><summary>Evidencia: tests en rojo antes de implementar</summary>
+
+```
+(pegar salida de uv run pytest)
+```
+
+</details>
