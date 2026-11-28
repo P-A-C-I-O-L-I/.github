@@ -4,7 +4,26 @@ body:
   - type: markdown
     attributes:
       value: |
-        Una tarea solo pasa a **Ready** si cumple la Definition of Ready: criterios de aceptación verificables, servicio y contrato identificados, dependencias conocidas y ADR aceptado si implica una decisión nueva.
+        Una tarea solo pasa a **Ready** si cumple la Definition of Ready: nivel de riesgo declarado (y ficha de diseño revisada si es alto), criterios de aceptación verificables, servicio y contrato identificados, dependencias conocidas y ADR aceptado si implica una decisión nueva.
+  - type: dropdown
+    id: riesgo
+    attributes:
+      label: Nivel de riesgo
+      description: Decide qué pruebas y revisiones son obligatorias. Ante la duda, elige el nivel más alto.
+      options:
+        - "Bajo: no cambia el comportamiento (documentación, herramientas, dependencias menores)"
+        - "Medio: cambia el comportamiento sin tocar datos de clientes, montos, contratos ni seguridad"
+        - "Alto: datos de clientes, montos, contratos o APIs, seguridad, archivos subidos por clientes, migraciones o infraestructura"
+    validations:
+      required: true
+  - type: input
+    id: ficha
+    attributes:
+      label: Ficha de diseño
+      description: Obligatoria si el riesgo es alto. Enlaza el issue de la ficha.
+      placeholder: "#N"
+    validations:
+      required: false
   - type: textarea
     id: contexto
     attributes:
