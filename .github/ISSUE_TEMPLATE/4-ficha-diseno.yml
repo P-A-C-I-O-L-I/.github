@@ -58,7 +58,7 @@ body:
       options:
         - label: Unitarias
         - label: De propiedades (Hypothesis)
-        - label: De integración (PostgreSQL, RabbitMQ o S3 reales)
+        - label: De integración (base de datos, mensajería o almacenamiento reales)
         - label: De aislamiento entre clientes
         - label: De contrato
         - label: De entradas maliciosas
